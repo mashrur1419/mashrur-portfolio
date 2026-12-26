@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mashrur Rahman · UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Mashrur Rahman, UI/UX designer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="goo">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur"/>
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -9" result="goo"/>
+        <feComposite in="SourceGraphic" in2="goo" operator="atop"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <div class="ring" id="ring" aria-hidden="true"></div>
+  <div class="bg-blob b1" aria-hidden="true"></div>
+  <div class="bg-blob b2" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo" data-cfg="name">Mashrur Rahman</a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="pill">Let's talk</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-text">
+        <span class="badge"><i></i><span data-cfg="available">Available for new projects</span></span>
+        <h1 id="hero-name" aria-label="Mashrur Rahman"></h1>
+        <p class="role" data-cfg="role"></p>
+        <p class="tagline" data-cfg="tagline"></p>
+        <a href="#work" class="link-arrow">See selected work <span>↓</span></a>
+      </div>
+      <div class="hero-stage" id="idcard-stage">
+        <canvas id="idcard-canvas" aria-hidden="true"></canvas>
+        <p class="grab">GRAB THE CARD ↑</p>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Skills">
+      <div class="marquee-track" id="marquee"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="reveal-wrap">
+        <div class="reveal" id="reveal">
+          <img class="r-normal" id="img-normal" alt="Portrait of Mashrur Rahman">
+          <img class="r-hero" id="img-hero" alt="" aria-hidden="true">
+          <div class="r-lens" id="lens"></div>
+        </div>
+        <p class="caption" id="reveal-caption">HOVER THE PHOTO</p>
+      </div>
+      <div class="about-text">
+        <p class="eyebrow">( 01 ) About</p>
+        <h2>Design that feels obvious<br>to use.</h2>
+        <p class="about-copy" data-cfg="about"></p>
+        <ul class="strengths" id="strengths"></ul>
+        <p class="eyebrow tools-label">Tools I use</p>
+        <div class="tools" id="tools"></div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <p class="eyebrow">( 02 ) Selected work</p>
+      <h2>Projects worth<br>a closer look.</h2>
+      <ol class="work-list" id="work-list"></ol>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">( 03 ) Contact</p>
+      <h2>Have an idea?<br>Let's shape it.</h2>
+
+      <div class="goo-wrap">
+        <a class="goo-btn" id="goo-btn" href="#contact">
+          <span class="goo-fx" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i>
+          </span>
+          <span class="goo-label" id="goo-label">Let's Do It Together</span>
+        </a>
+      </div>
+
+      <div class="contact-row">
+        <button class="copy" id="copy-email" type="button">
+          <span id="email-text"></span>
+          <em id="copy-state">Copy</em>
+        </button>
+        <a class="wa" id="wa-link" target="_blank" rel="noopener">WhatsApp ↗</a>
+      </div>
+      <div class="socials" id="socials"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span data-cfg="name"></span>
+    <span id="year"></span>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
